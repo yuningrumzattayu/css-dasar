@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Content</title>
+
+    <style>
+      .content {
+        content: 'Text';
+      }
+
+      .content::before {
+        content: 'arum';
+      }
+
+      .content::after {
+        content: 'arum';
+      }
+
+      /* hanya bisa diganti kontennya menggunakan image, tidak bisa teks  */
+    </style>
+  </head>
+  <body>
+    <p class="content">Ini Konten</p>
+  </body>
+</html>

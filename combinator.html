@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Combinator</title>
+
+    <!-- descendants selector (menggunaka spasi) -->
+    <style>
+      /* div p {
+          color: red;
+        } */
+      /* child selector */
+      /* div > p {
+          color: red;
+        } */
+
+      /* adjacent selector (yg dipilih sejajar, tetapi hanya satu) */
+
+      /* div + p {
+          color: red;
+        }
+      */ /* general sibling (semua yg sejajar, setelahnya) */
+      div ~ p {
+        color: red;
+      }
+    </style>
+  </head>
+  <body>
+    <div>
+      <article>
+        <p>Ini tidak dipilih</p>
+      </article>
+      <p>Ini tidak dipilih</p>
+    </div>
+    <p>Ini dipilih</p>
+    <p>Ini dipilih</p>
+  </body>
+</html>

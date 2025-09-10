@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Table</title>
+    <style>
+      table,tr,th,td {
+        border-style: solid;
+        border-width: 2px;
+        border-collapse: collapse;
+
+      }
+
+      td {
+        text-align: center;
+      }
+
+      tr:hover {
+        background-color: pink;
+      }
+
+      .ganjil {
+        background-color: burlywood;
+      }
+
+      .genap {
+        background-color: beige;
+      }
+
+      table {
+        width: 200px;
+        height: 200px;
+      }
+    </style>
+  </head>
+  <body>
+    <table>
+      <thead>
+        <tr>
+          <th>Nama</th>
+          <th>Nilai</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr class="ganjil">
+          <td>Arum</td>
+          <td>100</td>
+        </tr>
+          <tr class="genap">
+            <td>Arum</td>
+            <td>100</td>
+          </tr>
+          <tr class="ganjil">
+            <td>Arum</td>
+            <td>100</td>
+          </tr>
+          <tr class="genap">
+            <td>Arum</td>
+            <td>100</td>
+          </tr>
+         <tr class="ganjil">
+           <td>Arum</td>
+           <td>100</td>
+         </tr>
+        </tr>
+      </tbody>
+    </table>
+  </body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atribut Selector</title>
+
+    <style>
+      a[target='_blank'] {
+        color: red;
+      }
+
+      /* p[title~='belajar'] {
+        color: red;
+      } */
+
+      /* hanya satu kata, atau kata ditambah -
+      p[title|='belajar'] {
+        color: blueviolet;
+      } */
+
+      /* dipilih yg memiliki kata depan yg sama
+
+      p[title^='belajar'] {
+        color: red;
+      } */
+
+      /* kata yang diakhir, dipilih
+
+      p[title$='belajar'] {
+        color: red;
+      } */
+
+      /* semua yang mengandung kata
+      p[title*='belajar'] {
+        color: red;
+      } */
+
+      /* semua element yg memiliki kata dipilih */
+      [title*='belajar'] {
+        color: red;
+      }
+    </style>
+  </head>
+  <body>
+    <a href="" target="_blank">contoh 1</a>
+    <a href="">Contoh 2</a>
+    <a href="" target="_self">contoh 3</a>
+    <a href="">Contoh 4</a>
+
+    <p title="belajar">Ini dipilih</p>
+    <p title="belajarpemrograman">Ini tidak dipilih</p>
+    <p title="belajar-pemrograman">Ini tidak dipilih</p>
+    <p title="pemrograman belajar">Ini dipilih</p>
+
+    <span title="pemrograman belajar">ini dipilih</span>
+  </body>
+</html>
